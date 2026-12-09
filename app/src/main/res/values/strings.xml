@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Echo</string>
+    <string name="title_echo">ECHO</string>
+    <string name="subtitle_sonar_stealth">ISOMETRIC SONAR STEALTH // DON\'T SPLASH</string>
+    <string name="start_instructions">Pulse sonar to reveal shadowed corridors, gather 3 Resonance Shards, and wade silently past puddles to escape.</string>
+    <string name="action_enter_darkness">ENTER CORRIDORS</string>
+    <string name="action_ping">PING</string>
+    <string name="action_sneak">SNEAK</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">RESTART SECTOR</string>
+    <string name="action_next_sector">NEXT SECTOR</string>
+    <string name="action_replay_all">PLAY FROM SECTOR 01</string>
+    <string name="status_paused">SIGNAL PAUSED</string>
+    <string name="status_won">EXTRACTED</string>
+    <string name="status_lost">DETECTED</string>
+    <string name="warning_splashed">SPLASHED! SENTINELS ALERTED</string>
+    <string name="cd_mute_audio">Toggle audio</string>
+    <string name="cd_ping_button">Emit sonar ping</string>
+    <string name="cd_sneak_button">Toggle silent sneak mode</string>
+    <string name="cd_pause_button">Pause game</string>
+</resources>

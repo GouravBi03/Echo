@@ -1,0 +1,6 @@
+{
+  "name": "Echo",
+  "description": "An offline sound-based stealth game where you navigate pure darkness by emitting sonar pings that briefly reveal neon wireframe geometry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
